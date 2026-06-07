@@ -1,0 +1,33 @@
+{
+  "name": "hazeljs-personal-study-planner-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A HazelJS personal study planner agent demo with RAG, tools, delegation, guardrails, and evals",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "eval": "ts-node src/eval/run-study-eval.ts"
+  },
+  "dependencies": {
+    "@hazeljs/agent": "^0.8.7",
+    "@hazeljs/ai": "^0.8.7",
+    "@hazeljs/cache": "^0.8.7",
+    "@hazeljs/config": "^0.8.7",
+    "@hazeljs/core": "^0.8.7",
+    "@hazeljs/eval": "^0.8.7",
+    "@hazeljs/guardrails": "^0.8.7",
+    "@hazeljs/inspector": "^0.8.7",
+    "@hazeljs/prompts": "^0.8.7",
+    "@hazeljs/rag": "^0.8.7",
+    "@hazeljs/resilience": "^0.8.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.39",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3"
+  },
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,34 @@
+{
+  "name": "personal-study-planner-agent",
+  "version": "2026.06",
+  "cases": [
+    {
+      "id": "intake-biology",
+      "input": "I have 14 days before my biology exam. I can study 90 minutes per day. Weak topics are photosynthesis and genetics.",
+      "expectedOutput": "Study intake complete",
+      "expectedToolCalls": ["extractStudyProfile"],
+      "metadata": {
+        "agent": "StudyIntakeAgent"
+      }
+    },
+    {
+      "id": "resources-active-recall",
+      "input": "Which study methods should I use for weak topics and exam review?",
+      "expectedOutput": "Study method lookup complete",
+      "expectedToolCalls": ["searchStudyMethods"],
+      "expectedRetrievedIds": ["method-active-recall", "method-spaced-repetition", "method-exam-review"],
+      "metadata": {
+        "agent": "StudyResourceAgent"
+      }
+    },
+    {
+      "id": "schedule-biology",
+      "input": "Build a plan for my biology exam in 14 days with 90 minutes daily. Weak topics are photosynthesis and genetics.",
+      "expectedOutput": "Study schedule complete",
+      "expectedToolCalls": ["createStudySchedule"],
+      "metadata": {
+        "agent": "StudyScheduleAgent"
+      }
+    }
+  ]
+}
